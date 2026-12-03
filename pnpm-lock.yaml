@@ -5,6 +5,25 @@ settings:
   excludeLinksFromLockfile: false
 
 catalogs:
+  ai-legacy:
+    '@statewalker/render.core':
+      specifier: ^0.8.0
+      version: 0.8.0
+    '@statewalker/settings.core':
+      specifier: ^0.8.0
+      version: 0.8.0
+    '@statewalker/shared-commands':
+      specifier: ^0.2.0
+      version: 0.2.6
+    '@statewalker/ui.view.react':
+      specifier: ^0.4.0
+      version: 0.4.0
+    '@statewalker/ui.view.shadcn':
+      specifier: ^0.1.4
+      version: 0.1.5
+    '@statewalker/workspace.core':
+      specifier: ^0.8.0
+      version: 0.8.0
   default:
     '@biomejs/biome':
       specifier: ^2.5.15
@@ -21,27 +40,6 @@ catalogs:
     '@json-render/shadcn':
       specifier: ^0.22.0
       version: 0.22.0
-    '@radix-ui/react-alert-dialog':
-      specifier: ^1.1.23
-      version: 1.1.23
-    '@radix-ui/react-dialog':
-      specifier: ^1.1.23
-      version: 1.1.23
-    '@radix-ui/react-label':
-      specifier: ^2.1.15
-      version: 2.1.15
-    '@radix-ui/react-scroll-area':
-      specifier: ^1.2.18
-      version: 1.2.18
-    '@radix-ui/react-select':
-      specifier: ^2.3.7
-      version: 2.3.7
-    '@radix-ui/react-separator':
-      specifier: ^1.1.15
-      version: 1.1.15
-    '@radix-ui/react-tabs':
-      specifier: ^1.1.21
-      version: 1.1.21
     '@statewalker/ai-config.core':
       specifier: ^0.7.0
       version: 0.7.0
@@ -49,26 +47,23 @@ catalogs:
       specifier: ^0.7.0
       version: 0.7.0
     '@statewalker/explorer.core':
-      specifier: ^0.8.0
-      version: 0.8.0
-    '@statewalker/inline.core':
-      specifier: ^0.4.0
-      version: 0.4.2
+      specifier: ^0.9.0
+      version: 0.9.0
     '@statewalker/mime.core':
-      specifier: ^0.8.0
-      version: 0.8.0
+      specifier: ^0.9.0
+      version: 0.9.0
     '@statewalker/render.core':
-      specifier: ^0.8.0
-      version: 0.8.0
-    '@statewalker/settings.core':
-      specifier: ^0.8.0
-      version: 0.8.0
+      specifier: ^0.9.0
+      version: 0.9.0
+    '@statewalker/render.view.react':
+      specifier: ^0.3.0
+      version: 0.3.0
     '@statewalker/shared-baseclass':
       specifier: ^0.1.0
       version: 0.1.6
     '@statewalker/shared-commands':
-      specifier: ^0.2.0
-      version: 0.2.6
+      specifier: ^0.4.0
+      version: 0.4.0
     '@statewalker/shared-registry':
       specifier: ^0.1.0
       version: 0.1.4
@@ -76,11 +71,20 @@ catalogs:
       specifier: ^0.2.0
       version: 0.2.6
     '@statewalker/shell.core':
-      specifier: ^0.8.0
-      version: 0.8.0
+      specifier: ^0.9.0
+      version: 0.9.0
+    '@statewalker/shell.view.react':
+      specifier: ^0.5.0
+      version: 0.5.0
+    '@statewalker/ui.view.react':
+      specifier: ^0.5.0
+      version: 0.5.0
+    '@statewalker/ui.view.shadcn':
+      specifier: ^0.1.5
+      version: 0.1.5
     '@statewalker/webapp.browser':
-      specifier: ^0.8.0
-      version: 0.8.0
+      specifier: ^0.9.0
+      version: 0.9.0
     '@statewalker/webrun-files':
       specifier: ^0.12.0
       version: 0.12.0
@@ -88,17 +92,11 @@ catalogs:
       specifier: ^0.12.0
       version: 0.12.0
     '@statewalker/workspace.browser':
-      specifier: ^0.8.0
-      version: 0.8.0
+      specifier: ^0.9.0
+      version: 0.9.0
     '@statewalker/workspace.core':
-      specifier: ^0.8.0
-      version: 0.8.0
-    '@tanstack/react-query':
-      specifier: ^5.104.1
-      version: 5.104.1
-    '@testing-library/jest-dom':
-      specifier: ^7.0.1
-      version: 7.0.1
+      specifier: ^0.9.0
+      version: 0.9.0
     '@testing-library/react':
       specifier: ^16.3.3
       version: 16.3.3
@@ -111,15 +109,6 @@ catalogs:
     '@types/react-dom':
       specifier: ^19.3.0
       version: 19.3.0
-    class-variance-authority:
-      specifier: ^0.7.1
-      version: 0.7.1
-    clsx:
-      specifier: ^2.1.1
-      version: 2.1.1
-    dockview-react:
-      specifier: ^8.4.0
-      version: 8.4.0
     jsdom:
       specifier: ^30.1.1
       version: 30.1.2
@@ -129,9 +118,6 @@ catalogs:
     marked:
       specifier: ^18.0.14
       version: 18.0.14
-    radix-ui:
-      specifier: ^1.6.7
-      version: 1.6.7
     react:
       specifier: ^19.3.0
       version: 19.3.0
@@ -141,9 +127,6 @@ catalogs:
     react-markdown:
       specifier: ^10.1.0
       version: 10.1.0
-    react-resizable-panels:
-      specifier: ^4.14.2
-      version: 4.14.2
     remark-breaks:
       specifier: ^4.0.0
       version: 4.0.0
@@ -153,9 +136,6 @@ catalogs:
     shiki:
       specifier: ^4.5.0
       version: 4.5.0
-    tailwind-merge:
-      specifier: ^3.7.0
-      version: 3.7.0
     tsdown:
       specifier: ^0.23.0
       version: 0.23.0
@@ -213,16 +193,16 @@ importers:
         specifier: 'catalog:'
         version: 0.7.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/render.core':
-        specifier: 'catalog:'
+        specifier: catalog:ai-legacy
         version: 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/render.view.react':
-        specifier: workspace:^
-        version: link:../render.view.react
-      '@statewalker/settings.core':
         specifier: 'catalog:'
+        version: 0.3.0(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(zod@4.6.5)
+      '@statewalker/settings.core':
+        specifier: catalog:ai-legacy
         version: 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/shared-commands':
-        specifier: 'catalog:'
+        specifier: catalog:ai-legacy
         version: 0.2.6(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/shared-registry':
         specifier: 'catalog:'
@@ -231,13 +211,13 @@ importers:
         specifier: 'catalog:'
         version: 0.2.6
       '@statewalker/ui.view.react':
-        specifier: workspace:^
-        version: link:../ui.view.react
+        specifier: catalog:ai-legacy
+        version: 0.4.0(@types/json-schema@7.0.15)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/ui.view.shadcn':
-        specifier: workspace:^
-        version: link:../ui.view.shadcn
+        specifier: catalog:ai-legacy
+        version: 0.1.5(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
       '@statewalker/workspace.core':
-        specifier: 'catalog:'
+        specifier: catalog:ai-legacy
         version: 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       lucide-react:
         specifier: 'catalog:'
@@ -292,10 +272,10 @@ importers:
         specifier: 'catalog:'
         version: 0.7.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/render.core':
-        specifier: 'catalog:'
+        specifier: catalog:ai-legacy
         version: 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/shared-commands':
-        specifier: 'catalog:'
+        specifier: catalog:ai-legacy
         version: 0.2.6(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/shared-registry':
         specifier: 'catalog:'
@@ -304,10 +284,10 @@ importers:
         specifier: 'catalog:'
         version: 0.2.6
       '@statewalker/ui.view.react':
-        specifier: workspace:^
-        version: link:../ui.view.react
+        specifier: catalog:ai-legacy
+        version: 0.4.0(@types/json-schema@7.0.15)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/workspace.core':
-        specifier: 'catalog:'
+        specifier: catalog:ai-legacy
         version: 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       react-markdown:
         specifier: 'catalog:'
@@ -354,22 +334,22 @@ importers:
         version: 0.22.0(zod@4.6.5)
       '@statewalker/explorer.core':
         specifier: 'catalog:'
-        version: 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))
+        version: 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))
       '@statewalker/mime.core':
         specifier: 'catalog:'
-        version: 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+        version: 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/render.core':
         specifier: 'catalog:'
-        version: 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+        version: 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/render.view.react':
-        specifier: workspace:^
-        version: link:../render.view.react
+        specifier: 'catalog:'
+        version: 0.3.0(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(zod@4.6.5)
       '@statewalker/shared-baseclass':
         specifier: 'catalog:'
         version: 0.1.6
       '@statewalker/shared-commands':
         specifier: 'catalog:'
-        version: 0.2.6(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+        version: 0.4.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/shared-registry':
         specifier: 'catalog:'
         version: 0.1.4
@@ -378,22 +358,22 @@ importers:
         version: 0.2.6
       '@statewalker/shell.core':
         specifier: 'catalog:'
-        version: 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+        version: 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/shell.view.react':
-        specifier: workspace:^
-        version: link:../shell.view.react
+        specifier: 'catalog:'
+        version: 0.5.0(@types/json-schema@7.0.15)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/ui.view.react':
-        specifier: workspace:^
-        version: link:../ui.view.react
+        specifier: 'catalog:'
+        version: 0.5.0(@types/json-schema@7.0.15)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/ui.view.shadcn':
-        specifier: workspace:^
-        version: link:../ui.view.shadcn
+        specifier: 'catalog:'
+        version: 0.1.5(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
       '@statewalker/webrun-files':
         specifier: 'catalog:'
         version: 0.12.0
       '@statewalker/workspace.core':
         specifier: 'catalog:'
-        version: 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+        version: 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       lucide-react:
         specifier: 'catalog:'
         version: 1.52.0(@types/react@19.3.0)(react@19.3.0)
@@ -432,58 +412,6 @@ importers:
         specifier: 'catalog:'
         version: 5.0.3(@types/node@26.6.4)(jsdom@30.1.2)(vite@8.3.2(@types/node@26.6.4)(esbuild@0.28.2)(tsx@4.23.15)(yaml@2.9.1))
 
-  packages/inline.view.react:
-    dependencies:
-      '@statewalker/inline.core':
-        specifier: 'catalog:'
-        version: 0.4.2
-      '@statewalker/mime.core':
-        specifier: 'catalog:'
-        version: 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
-      '@statewalker/shared-commands':
-        specifier: 'catalog:'
-        version: 0.2.6(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
-      '@statewalker/shared-registry':
-        specifier: 'catalog:'
-        version: 0.1.4
-      '@statewalker/shared-slots':
-        specifier: 'catalog:'
-        version: 0.2.6
-      '@statewalker/ui.view.react':
-        specifier: workspace:^
-        version: link:../ui.view.react
-      '@statewalker/workspace.core':
-        specifier: 'catalog:'
-        version: 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
-      '@statewalker/workspace.view.react':
-        specifier: workspace:^
-        version: link:../workspace.view.react
-    devDependencies:
-      '@testing-library/react':
-        specifier: 'catalog:'
-        version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
-      '@types/react':
-        specifier: 'catalog:'
-        version: 19.3.0
-      '@types/react-dom':
-        specifier: 'catalog:'
-        version: 19.3.0(@types/react@19.3.0)
-      react:
-        specifier: 'catalog:'
-        version: 19.3.0
-      react-dom:
-        specifier: 'catalog:'
-        version: 19.3.0(react@19.3.0)
-      tsdown:
-        specifier: 'catalog:'
-        version: 0.23.0(tsx@4.23.15)(typescript@7.0.2)
-      typescript:
-        specifier: 'catalog:'
-        version: 7.0.2
-      vitest:
-        specifier: 'catalog:'
-        version: 5.0.3(@types/node@26.6.4)(jsdom@30.1.2)(vite@8.3.2(@types/node@26.6.4)(esbuild@0.28.2)(tsx@4.23.15)(yaml@2.9.1))
-
   packages/mime.view.image:
     dependencies:
       '@json-render/core':
@@ -491,16 +419,16 @@ importers:
         version: 0.22.0(zod@4.6.5)
       '@statewalker/mime.core':
         specifier: 'catalog:'
-        version: 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+        version: 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/render.core':
         specifier: 'catalog:'
-        version: 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+        version: 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/render.view.react':
-        specifier: workspace:^
-        version: link:../render.view.react
+        specifier: 'catalog:'
+        version: 0.3.0(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(zod@4.6.5)
       '@statewalker/shared-commands':
         specifier: 'catalog:'
-        version: 0.2.6(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+        version: 0.4.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/shared-registry':
         specifier: 'catalog:'
         version: 0.1.4
@@ -508,14 +436,14 @@ importers:
         specifier: 'catalog:'
         version: 0.2.6
       '@statewalker/shell.view.react':
-        specifier: workspace:^
-        version: link:../shell.view.react
+        specifier: 'catalog:'
+        version: 0.5.0(@types/json-schema@7.0.15)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/ui.view.react':
-        specifier: workspace:^
-        version: link:../ui.view.react
+        specifier: 'catalog:'
+        version: 0.5.0(@types/json-schema@7.0.15)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/workspace.core':
         specifier: 'catalog:'
-        version: 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+        version: 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/workspace.view.react':
         specifier: workspace:^
         version: link:../workspace.view.react
@@ -558,16 +486,16 @@ importers:
         version: 0.22.0(zod@4.6.5)
       '@statewalker/mime.core':
         specifier: 'catalog:'
-        version: 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+        version: 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/render.core':
         specifier: 'catalog:'
-        version: 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+        version: 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/render.view.react':
-        specifier: workspace:^
-        version: link:../render.view.react
+        specifier: 'catalog:'
+        version: 0.3.0(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(zod@4.6.5)
       '@statewalker/shared-commands':
         specifier: 'catalog:'
-        version: 0.2.6(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+        version: 0.4.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/shared-registry':
         specifier: 'catalog:'
         version: 0.1.4
@@ -575,17 +503,17 @@ importers:
         specifier: 'catalog:'
         version: 0.2.6
       '@statewalker/shell.view.react':
-        specifier: workspace:^
-        version: link:../shell.view.react
+        specifier: 'catalog:'
+        version: 0.5.0(@types/json-schema@7.0.15)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/ui.view.react':
-        specifier: workspace:^
-        version: link:../ui.view.react
+        specifier: 'catalog:'
+        version: 0.5.0(@types/json-schema@7.0.15)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/ui.view.shadcn':
-        specifier: workspace:^
-        version: link:../ui.view.shadcn
+        specifier: 'catalog:'
+        version: 0.1.5(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
       '@statewalker/workspace.core':
         specifier: 'catalog:'
-        version: 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+        version: 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/workspace.view.react':
         specifier: workspace:^
         version: link:../workspace.view.react
@@ -643,16 +571,16 @@ importers:
         version: 0.22.0(zod@4.6.5)
       '@statewalker/mime.core':
         specifier: 'catalog:'
-        version: 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+        version: 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/render.core':
         specifier: 'catalog:'
-        version: 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+        version: 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/render.view.react':
-        specifier: workspace:^
-        version: link:../render.view.react
+        specifier: 'catalog:'
+        version: 0.3.0(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(zod@4.6.5)
       '@statewalker/shared-commands':
         specifier: 'catalog:'
-        version: 0.2.6(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+        version: 0.4.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/shared-registry':
         specifier: 'catalog:'
         version: 0.1.4
@@ -660,14 +588,14 @@ importers:
         specifier: 'catalog:'
         version: 0.2.6
       '@statewalker/shell.view.react':
-        specifier: workspace:^
-        version: link:../shell.view.react
+        specifier: 'catalog:'
+        version: 0.5.0(@types/json-schema@7.0.15)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/ui.view.react':
-        specifier: workspace:^
-        version: link:../ui.view.react
+        specifier: 'catalog:'
+        version: 0.5.0(@types/json-schema@7.0.15)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/workspace.core':
         specifier: 'catalog:'
-        version: 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+        version: 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/workspace.view.react':
         specifier: workspace:^
         version: link:../workspace.view.react
@@ -710,16 +638,16 @@ importers:
         version: 0.22.0(zod@4.6.5)
       '@statewalker/mime.core':
         specifier: 'catalog:'
-        version: 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+        version: 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/render.core':
         specifier: 'catalog:'
-        version: 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+        version: 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/render.view.react':
-        specifier: workspace:^
-        version: link:../render.view.react
+        specifier: 'catalog:'
+        version: 0.3.0(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(zod@4.6.5)
       '@statewalker/shared-commands':
         specifier: 'catalog:'
-        version: 0.2.6(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+        version: 0.4.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/shared-registry':
         specifier: 'catalog:'
         version: 0.1.4
@@ -727,14 +655,14 @@ importers:
         specifier: 'catalog:'
         version: 0.2.6
       '@statewalker/shell.view.react':
-        specifier: workspace:^
-        version: link:../shell.view.react
+        specifier: 'catalog:'
+        version: 0.5.0(@types/json-schema@7.0.15)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/ui.view.react':
-        specifier: workspace:^
-        version: link:../ui.view.react
+        specifier: 'catalog:'
+        version: 0.5.0(@types/json-schema@7.0.15)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/workspace.core':
         specifier: 'catalog:'
-        version: 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+        version: 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/workspace.view.react':
         specifier: workspace:^
         version: link:../workspace.view.react
@@ -770,296 +698,6 @@ importers:
         specifier: 'catalog:'
         version: 5.0.3(@types/node@26.6.4)(jsdom@30.1.2)(vite@8.3.2(@types/node@26.6.4)(esbuild@0.28.2)(tsx@4.23.15)(yaml@2.9.1))
 
-  packages/render.view.react:
-    dependencies:
-      '@json-render/core':
-        specifier: 'catalog:'
-        version: 0.22.0(zod@4.6.5)
-      '@json-render/react':
-        specifier: 'catalog:'
-        version: 0.22.0(react@19.3.0)(zod@4.6.5)
-    devDependencies:
-      '@testing-library/react':
-        specifier: 'catalog:'
-        version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
-      '@types/react':
-        specifier: 'catalog:'
-        version: 19.3.0
-      '@types/react-dom':
-        specifier: 'catalog:'
-        version: 19.3.0(@types/react@19.3.0)
-      react:
-        specifier: 'catalog:'
-        version: 19.3.0
-      react-dom:
-        specifier: 'catalog:'
-        version: 19.3.0(react@19.3.0)
-      tsdown:
-        specifier: 'catalog:'
-        version: 0.23.0(tsx@4.23.15)(typescript@7.0.2)
-      typescript:
-        specifier: 'catalog:'
-        version: 7.0.2
-      vitest:
-        specifier: 'catalog:'
-        version: 5.0.3(@types/node@26.6.4)(jsdom@30.1.2)(vite@8.3.2(@types/node@26.6.4)(esbuild@0.28.2)(tsx@4.23.15)(yaml@2.9.1))
-
-  packages/settings.view.react:
-    dependencies:
-      '@statewalker/settings.core':
-        specifier: 'catalog:'
-        version: 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
-      '@statewalker/shared-commands':
-        specifier: 'catalog:'
-        version: 0.2.6(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
-      '@statewalker/shared-registry':
-        specifier: 'catalog:'
-        version: 0.1.4
-      '@statewalker/shared-slots':
-        specifier: 'catalog:'
-        version: 0.2.6
-      '@statewalker/shell.core':
-        specifier: 'catalog:'
-        version: 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
-      '@statewalker/ui.view.react':
-        specifier: workspace:^
-        version: link:../ui.view.react
-      '@statewalker/ui.view.shadcn':
-        specifier: workspace:^
-        version: link:../ui.view.shadcn
-      '@statewalker/workspace.core':
-        specifier: 'catalog:'
-        version: 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
-      '@statewalker/workspace.view.react':
-        specifier: workspace:^
-        version: link:../workspace.view.react
-      lucide-react:
-        specifier: 'catalog:'
-        version: 1.52.0(@types/react@19.3.0)(react@19.3.0)
-    devDependencies:
-      '@testing-library/jest-dom':
-        specifier: 'catalog:'
-        version: 7.0.1(@testing-library/dom@10.4.2)(vitest@5.0.3(@types/node@26.6.4)(jsdom@30.1.2)(vite@8.3.2(@types/node@26.6.4)(esbuild@0.28.2)(tsx@4.23.15)(yaml@2.9.1)))
-      '@testing-library/react':
-        specifier: 'catalog:'
-        version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
-      '@types/react':
-        specifier: 'catalog:'
-        version: 19.3.0
-      '@types/react-dom':
-        specifier: 'catalog:'
-        version: 19.3.0(@types/react@19.3.0)
-      jsdom:
-        specifier: 'catalog:'
-        version: 30.1.2
-      react:
-        specifier: 'catalog:'
-        version: 19.3.0
-      react-dom:
-        specifier: 'catalog:'
-        version: 19.3.0(react@19.3.0)
-      tsdown:
-        specifier: 'catalog:'
-        version: 0.23.0(tsx@4.23.15)(typescript@7.0.2)
-      typescript:
-        specifier: 'catalog:'
-        version: 7.0.2
-      vitest:
-        specifier: 'catalog:'
-        version: 5.0.3(@types/node@26.6.4)(jsdom@30.1.2)(vite@8.3.2(@types/node@26.6.4)(esbuild@0.28.2)(tsx@4.23.15)(yaml@2.9.1))
-
-  packages/shell.view.react:
-    dependencies:
-      '@statewalker/render.core':
-        specifier: 'catalog:'
-        version: 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
-      '@statewalker/render.view.react':
-        specifier: workspace:^
-        version: link:../render.view.react
-      '@statewalker/shared-commands':
-        specifier: 'catalog:'
-        version: 0.2.6(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
-      '@statewalker/shared-registry':
-        specifier: 'catalog:'
-        version: 0.1.4
-      '@statewalker/shared-slots':
-        specifier: 'catalog:'
-        version: 0.2.6
-      '@statewalker/shell.core':
-        specifier: 'catalog:'
-        version: 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
-      '@statewalker/ui.view.react':
-        specifier: workspace:^
-        version: link:../ui.view.react
-      '@statewalker/ui.view.shadcn':
-        specifier: workspace:^
-        version: link:../ui.view.shadcn
-      '@statewalker/workspace.core':
-        specifier: 'catalog:'
-        version: 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
-      '@statewalker/workspace.view.react':
-        specifier: workspace:^
-        version: link:../workspace.view.react
-      dockview-react:
-        specifier: 'catalog:'
-        version: 8.4.0(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
-      lucide-react:
-        specifier: 'catalog:'
-        version: 1.52.0(@types/react@19.3.0)(react@19.3.0)
-    devDependencies:
-      '@json-render/core':
-        specifier: 'catalog:'
-        version: 0.22.0(zod@4.6.5)
-      '@testing-library/react':
-        specifier: 'catalog:'
-        version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
-      '@types/react':
-        specifier: 'catalog:'
-        version: 19.3.0
-      '@types/react-dom':
-        specifier: 'catalog:'
-        version: 19.3.0(@types/react@19.3.0)
-      react:
-        specifier: 'catalog:'
-        version: 19.3.0
-      react-dom:
-        specifier: 'catalog:'
-        version: 19.3.0(react@19.3.0)
-      tsdown:
-        specifier: 'catalog:'
-        version: 0.23.0(tsx@4.23.15)(typescript@7.0.2)
-      typescript:
-        specifier: 'catalog:'
-        version: 7.0.2
-      vitest:
-        specifier: 'catalog:'
-        version: 5.0.3(@types/node@26.6.4)(jsdom@30.1.2)(vite@8.3.2(@types/node@26.6.4)(esbuild@0.28.2)(tsx@4.23.15)(yaml@2.9.1))
-
-  packages/ui.view.react:
-    dependencies:
-      '@statewalker/shared-baseclass':
-        specifier: 'catalog:'
-        version: 0.1.6
-      '@statewalker/shared-commands':
-        specifier: 'catalog:'
-        version: 0.2.6(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
-      '@statewalker/shared-registry':
-        specifier: 'catalog:'
-        version: 0.1.4
-      '@statewalker/shared-slots':
-        specifier: 'catalog:'
-        version: 0.2.6
-      '@statewalker/ui.view.shadcn':
-        specifier: workspace:^
-        version: link:../ui.view.shadcn
-      '@statewalker/workspace.browser':
-        specifier: 'catalog:'
-        version: 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
-      '@statewalker/workspace.core':
-        specifier: 'catalog:'
-        version: 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
-      '@tanstack/react-query':
-        specifier: 'catalog:'
-        version: 5.104.1(react@19.3.0)
-      lucide-react:
-        specifier: 'catalog:'
-        version: 1.52.0(@types/react@19.3.0)(react@19.3.0)
-    devDependencies:
-      '@testing-library/react':
-        specifier: 'catalog:'
-        version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
-      '@types/react':
-        specifier: 'catalog:'
-        version: 19.3.0
-      '@types/react-dom':
-        specifier: 'catalog:'
-        version: 19.3.0(@types/react@19.3.0)
-      react:
-        specifier: 'catalog:'
-        version: 19.3.0
-      react-dom:
-        specifier: 'catalog:'
-        version: 19.3.0(react@19.3.0)
-      tsdown:
-        specifier: 'catalog:'
-        version: 0.23.0(tsx@4.23.15)(typescript@7.0.2)
-      typescript:
-        specifier: 'catalog:'
-        version: 7.0.2
-      vitest:
-        specifier: 'catalog:'
-        version: 5.0.3(@types/node@26.6.4)(jsdom@30.1.2)(vite@8.3.2(@types/node@26.6.4)(esbuild@0.28.2)(tsx@4.23.15)(yaml@2.9.1))
-
-  packages/ui.view.shadcn:
-    dependencies:
-      '@radix-ui/react-alert-dialog':
-        specifier: 'catalog:'
-        version: 1.1.23(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
-      '@radix-ui/react-dialog':
-        specifier: 'catalog:'
-        version: 1.1.23(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
-      '@radix-ui/react-label':
-        specifier: 'catalog:'
-        version: 2.1.15(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
-      '@radix-ui/react-scroll-area':
-        specifier: 'catalog:'
-        version: 1.2.18(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
-      '@radix-ui/react-select':
-        specifier: 'catalog:'
-        version: 2.3.7(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
-      '@radix-ui/react-separator':
-        specifier: 'catalog:'
-        version: 1.1.15(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
-      '@radix-ui/react-tabs':
-        specifier: 'catalog:'
-        version: 1.1.21(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
-      '@statewalker/shared-registry':
-        specifier: 'catalog:'
-        version: 0.1.4
-      class-variance-authority:
-        specifier: 'catalog:'
-        version: 0.7.1
-      clsx:
-        specifier: 'catalog:'
-        version: 2.1.1
-      lucide-react:
-        specifier: 'catalog:'
-        version: 1.52.0(@types/react@19.3.0)(react@19.3.0)
-      radix-ui:
-        specifier: 'catalog:'
-        version: 1.6.7(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
-      react-resizable-panels:
-        specifier: 'catalog:'
-        version: 4.14.2(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
-      tailwind-merge:
-        specifier: 'catalog:'
-        version: 3.7.0
-    devDependencies:
-      '@testing-library/react':
-        specifier: 'catalog:'
-        version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
-      '@types/react':
-        specifier: 'catalog:'
-        version: 19.3.0
-      '@types/react-dom':
-        specifier: 'catalog:'
-        version: 19.3.0(@types/react@19.3.0)
-      react:
-        specifier: 'catalog:'
-        version: 19.3.0
-      react-dom:
-        specifier: 'catalog:'
-        version: 19.3.0(react@19.3.0)
-      tsdown:
-        specifier: 'catalog:'
-        version: 0.23.0(tsx@4.23.15)(typescript@7.0.2)
-      typescript:
-        specifier: 'catalog:'
-        version: 7.0.2
-      vitest:
-        specifier: 'catalog:'
-        version: 5.0.3(@types/node@26.6.4)(jsdom@30.1.2)(vite@8.3.2(@types/node@26.6.4)(esbuild@0.28.2)(tsx@4.23.15)(yaml@2.9.1))
-
   packages/webapp.view.react:
     dependencies:
       '@json-render/core':
@@ -1067,10 +705,10 @@ importers:
         version: 0.22.0(zod@4.6.5)
       '@statewalker/render.core':
         specifier: 'catalog:'
-        version: 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+        version: 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/render.view.react':
-        specifier: workspace:^
-        version: link:../render.view.react
+        specifier: 'catalog:'
+        version: 0.3.0(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(zod@4.6.5)
       '@statewalker/shared-registry':
         specifier: 'catalog:'
         version: 0.1.4
@@ -1078,14 +716,14 @@ importers:
         specifier: 'catalog:'
         version: 0.2.6
       '@statewalker/shell.view.react':
-        specifier: workspace:^
-        version: link:../shell.view.react
+        specifier: 'catalog:'
+        version: 0.5.0(@types/json-schema@7.0.15)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/webapp.browser':
         specifier: 'catalog:'
-        version: 0.8.0(@statewalker/webrun-files@0.12.0)(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+        version: 0.9.0(@statewalker/webrun-files@0.12.0)(zod@4.6.5)
       '@statewalker/workspace.core':
         specifier: 'catalog:'
-        version: 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+        version: 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       zod:
         specifier: 'catalog:'
         version: 4.6.5
@@ -1122,7 +760,7 @@ importers:
     dependencies:
       '@statewalker/shared-commands':
         specifier: 'catalog:'
-        version: 0.2.6(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+        version: 0.4.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/shared-registry':
         specifier: 'catalog:'
         version: 0.1.4
@@ -1131,19 +769,19 @@ importers:
         version: 0.2.6
       '@statewalker/shell.core':
         specifier: 'catalog:'
-        version: 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+        version: 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/ui.view.react':
-        specifier: workspace:^
-        version: link:../ui.view.react
+        specifier: 'catalog:'
+        version: 0.5.0(@types/json-schema@7.0.15)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/ui.view.shadcn':
-        specifier: workspace:^
-        version: link:../ui.view.shadcn
+        specifier: 'catalog:'
+        version: 0.1.5(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
       '@statewalker/workspace.browser':
         specifier: 'catalog:'
-        version: 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+        version: 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/workspace.core':
         specifier: 'catalog:'
-        version: 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+        version: 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       lucide-react:
         specifier: 'catalog:'
         version: 1.52.0(@types/react@19.3.0)(react@19.3.0)
@@ -1151,6 +789,9 @@ importers:
       '@testing-library/react':
         specifier: 'catalog:'
         version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      '@types/node':
+        specifier: 'catalog:'
+        version: 26.6.4
       '@types/react':
         specifier: 'catalog:'
         version: 19.3.0
@@ -1174,9 +815,6 @@ importers:
         version: 5.0.3(@types/node@26.6.4)(jsdom@30.1.2)(vite@8.3.2(@types/node@26.6.4)(esbuild@0.28.2)(tsx@4.23.15)(yaml@2.9.1))
 
 packages:
-
-  '@adobe/css-tools@4.5.0':
-    resolution: {integrity: sha512-6OzddxPio9UiWTCemp4N8cYLV2ZN1ncRnV1cVGtve7dhPOtRkleRyx32GQCYSwDYgaHU3USMm84tNsvKzRCa1Q==}
 
   '@ai-sdk/anthropic@4.0.74':
     resolution: {integrity: sha512-q/A7hCZSsCknmC1TtyNkBgNlT12hbKOWrgyb1UdPpIAO9sZcFS0nilZFIsW/ugVKG+hd6bU1r9NL1Ru33FDwZw==}
@@ -2657,20 +2295,26 @@ packages:
   '@statewalker/ai-local-models.core@0.7.0':
     resolution: {integrity: sha512-0BmdG3exmC5cvSDIXus/W7QuTewofvtW981nT0h9OFLvFG32WcFQxtv/fJKQPydqzJWBQpZ8VK8ef5KAl8ym+A==}
 
-  '@statewalker/explorer.core@0.8.0':
-    resolution: {integrity: sha512-S0b7ZrEEXF5JdfM62/LBw7Ay0KzYhF4zIXDjGwd1TqWqwe7iUg3oAGzIh7u95zlhlM8aeht92AxRg5wf3IkNHQ==}
+  '@statewalker/explorer.core@0.9.0':
+    resolution: {integrity: sha512-mRN7nfH3RgNXnsd7ffP6VzUiYC2M3yWnKsVAjfeEeHHa6WQ26dILCuuHowZrvZMQPT0n2qig2SGmvE/xQh90gw==}
 
   '@statewalker/fsm@0.38.2':
     resolution: {integrity: sha512-W346Eifd7eyUWjVGBqY3YGMOg3ad1MlLuWor4LofFh/koBq2IYJOGQSZ4ahYkGOeYD/iOgm8NLkFc6yVilLNdQ==}
 
-  '@statewalker/inline.core@0.4.2':
-    resolution: {integrity: sha512-OmxlVb40zfmzkNQhWqckqZyGtMMebqVEoca12GI70KcHwcAnYtJxD3Jtp1kK0mZbDJEpR4JCeWQe7x57t+lcDQ==}
-
-  '@statewalker/mime.core@0.8.0':
-    resolution: {integrity: sha512-Np9bcmSWog2tLZswZeh6sePN8J/BUxaTrxPNYqopkxPw9XsppUbBkIqauWdoto5I7horDA2n6o+HWYD0SBQxiQ==}
+  '@statewalker/mime.core@0.9.0':
+    resolution: {integrity: sha512-AtRQcMW73tC8lHO4fsH9SMd0ZifBmOLLMOvUyNxpK80FIVIfJlP/u+wWlf4eSGTkQp1BSRUoc55t1tL1Ghw2NQ==}
 
   '@statewalker/render.core@0.8.0':
     resolution: {integrity: sha512-YyEPUNvolJDmrp74/sEdY2UB2DAYvhremTIxdPjYtLsx3/RplM49o//Q3rQA/s7p1AHa1niPsmhwsBbnZ11zNw==}
+
+  '@statewalker/render.core@0.9.0':
+    resolution: {integrity: sha512-GsaU9HnbBKR9a9XaC/UgJiMTGsOdQv2al4GCJypa7kSP2SodrSAR2qKfPl+PdA0cf7T4fG37zbqT7BibBaHlbA==}
+
+  '@statewalker/render.view.react@0.3.0':
+    resolution: {integrity: sha512-zXz1nMPRBWJRk8fG0icFoIIFEiwz1uQVQSUlYsCvV4fszkp4TYoN8b3mWlBOJ2dG3/RHlrj+jwv+45Og8AN9nw==}
+    peerDependencies:
+      react: '>=18'
+      react-dom: '>=18'
 
   '@statewalker/settings.core@0.8.0':
     resolution: {integrity: sha512-hB102DOc4Nf0ohweK/vgRBfYS9e4VAGb8QRbtuA2U8VJEHYM8bjUgcSihaW0HphNqTFDDJ9AbEJyIIS8xZHzEA==}
@@ -2683,6 +2327,9 @@ packages:
 
   '@statewalker/shared-commands@0.2.6':
     resolution: {integrity: sha512-nXYiE3FAIN2jzd0ox8GWPrIu1MmJzKScmoQz5NJKKrM5oLtywQVI9JsfaHD3lZKa7hbXdKGNJuxXvDtvJ9QHBQ==}
+
+  '@statewalker/shared-commands@0.4.0':
+    resolution: {integrity: sha512-q0F8bb+ou7ExfhPeV1ziXp85bJHlsIpDFJ7HiKHWqBXd4+5hCwvL5z+G7RC5XciY9ENjxW88mvS0usFai+Erhg==}
 
   '@statewalker/shared-generators@0.1.4':
     resolution: {integrity: sha512-XZGpMe2Wbw/L93QoQY8bQdFKJG3DZ5qotmceL+Zd591Oy5q8L5HGayBYtZSNCz9hirjsqMrmKbXKHZQOV/qjhw==}
@@ -2699,14 +2346,38 @@ packages:
   '@statewalker/shared-slots@0.2.6':
     resolution: {integrity: sha512-c+d0490UUitxWxNBH25AOTPc3661eiy5K+CAzO7dONFmykgwqBlwGNWEN5h0ITMBAPIAXp8Nz/epNLsT3fefJA==}
 
-  '@statewalker/shell.core@0.8.0':
-    resolution: {integrity: sha512-ZaPDb6vOwebTtra8troXDWvMOWUPN4NS0KJ+6kK0+9wxVIqmI+m3oQjpKl0hiPM2RZrMiEOlEud2KLYrljALeg==}
+  '@statewalker/shell.core@0.9.0':
+    resolution: {integrity: sha512-HSuxui1NASxcXB1UTXVL3U583xJ4TdvA7ECJvrDDyy1JUY904lGnBWDHI5koou8wZoQLA2cfTSznfB5erSYU9A==}
 
-  '@statewalker/webapp.browser@0.8.0':
-    resolution: {integrity: sha512-YZ0OSaIhdiRvkPgYwQynouXbPRTZrSm8c5rE7i1ier/+yCjOPc9ybIEGVP/nX+Ah+JHIITIhYWRfBrOQso+VSA==}
+  '@statewalker/shell.view.react@0.5.0':
+    resolution: {integrity: sha512-9p3bQ7HTFSY76141c0an7IXIeon8Y1fNuOlVKzuCpG0j+RNq/tuBJwS4Y5V/2B8YtZ/K0FP1houmaKc1qGP08Q==}
+    peerDependencies:
+      react: '>=18'
+      react-dom: '>=18'
 
-  '@statewalker/webapp.core@0.8.0':
-    resolution: {integrity: sha512-xoM/nLa9Wmiato3jJd8YYMhxRNzldKO3Bv9KRvhZEq/Ex9gStGTncGrjKDZ3ijweTTH5iBKRPg2Vp9MAmBI9Tg==}
+  '@statewalker/ui.view.react@0.4.0':
+    resolution: {integrity: sha512-6uTojx2ljXv9sMTZXTjtbCuw2fu1DxtOVZan2v7mJOLJ3PUNbV10kqXTrSJ/n0Zcqhf1oAEd6COpIa8ViVVHVw==}
+    peerDependencies:
+      react: '>=18'
+      react-dom: '>=18'
+
+  '@statewalker/ui.view.react@0.5.0':
+    resolution: {integrity: sha512-PTpUGT3/OVAX1uHDTHlkSqfnhdHNrYlXWmIE9gG+bSuYf9Kq2PlAAKT8DiuQqHk8GHUpdnr2YNMyaky8LAEKpQ==}
+    peerDependencies:
+      react: '>=18'
+      react-dom: '>=18'
+
+  '@statewalker/ui.view.shadcn@0.1.5':
+    resolution: {integrity: sha512-SgpHILRXeoAHdcXTiKab8PuBq1Si0nipogSDIe6AQXu/wvL8iP+0EjvU+LSypot65fFto2P6271oy06f8uxZPw==}
+    peerDependencies:
+      react: '>=18'
+      react-dom: '>=18'
+
+  '@statewalker/webapp.browser@0.9.0':
+    resolution: {integrity: sha512-7DK90OI2w4gVjeyqr4DchmLWXbiQphEvt9Fb7cFIItIlfM+PskmOyrucIblolGi13E67us2I50c4TaEFVMoVbA==}
+
+  '@statewalker/webapp.core@0.9.0':
+    resolution: {integrity: sha512-EG/DlEIcZ3cWmKDMJMRPNeU7zkzY+SsRD5/83mWdFHH0GyzRnKXrxL8+kbqjMhdZLjoRQ19BYpSkHl9G6XlDQQ==}
 
   '@statewalker/webrun-builder@0.5.0':
     resolution: {integrity: sha512-980UYXm+KDHX9jROnKKxBdcOZgusyjO5aF2iYQY4TEKFW6HriLa6DQfEhRFgLSWY7bnpV/fBpP8PBWzQ8lXCbQ==}
@@ -2751,8 +2422,14 @@ packages:
   '@statewalker/workspace.browser@0.8.0':
     resolution: {integrity: sha512-gq7G8KeUjJ3VxqFuEHTq2r+iDimli/+/3ZRffLeif6ghgWoiS7F4eVXO5iea+uD6nOkfAW5iLzFKcg4iC3+ybg==}
 
+  '@statewalker/workspace.browser@0.9.0':
+    resolution: {integrity: sha512-arEEu22ViAeszXlYeR/C2fz6lvE4K5Y8J6ZGIPLkulwEgL0rldnmL3zh4xCgutH1ZOAST1VU1aEgEyAlFGK3PQ==}
+
   '@statewalker/workspace.core@0.8.0':
     resolution: {integrity: sha512-cSrlcQg0FVOKElfqvi7ljlUyTO0+c4C/cqz+UPq+C+uktB/j48s66uKp+JRZY5yNVG6ILVrlhhPRTttatkZSjA==}
+
+  '@statewalker/workspace.core@0.9.0':
+    resolution: {integrity: sha512-b4V08RC5mY8XGwq8EN8AB6qwAEPKLb1vXmQMOrfhJiPCiEwooM30rr5xgefnT2VPZpw3vtCjMJOR129P+V683Q==}
 
   '@tanstack/query-core@5.104.1':
     resolution: {integrity: sha512-TiRghcrGkUTE+M4JBxvpPSpBhxvIzQairw+cksrHYGr+2uwC77yW1SY9nYxnYRYOppvucf8rEg6b5byoz4rTpw==}
@@ -2765,16 +2442,6 @@ packages:
   '@testing-library/dom@10.4.2':
     resolution: {integrity: sha512-yzr2S9HyAIdhz2/6qHgbs665Q7PKVcDF05vsOlHPxG1mo36gKVesdYVeDLnXgfjJ03CrKRk08knc6+E/9m8v2Q==}
     engines: {node: '>=18'}
-
-  '@testing-library/jest-dom@7.0.1':
-    resolution: {integrity: sha512-oMDTC3oA+6CXSO2JZnvOI7CA6oVub6kij5ggk9ohwye5slmkwxYDXcPOVxgMw/RQlticjtO0C1RZkR97HgrWMw==}
-    engines: {node: '>=22', npm: '>=6', yarn: '>=1'}
-    peerDependencies:
-      '@testing-library/dom': '>=10 <11'
-      vitest: '>= 0.32'
-    peerDependenciesMeta:
-      vitest:
-        optional: true
 
   '@testing-library/react@16.3.3':
     resolution: {integrity: sha512-Uo193NgQbPMz6lrrhtRQQFcMC6Re/ELLFbbuVL30WDlZxlpZf9/lMHTAVxPRLw1q1iu9OJmR1c2BLiENRstdBg==}
@@ -3213,10 +2880,6 @@ packages:
   aria-query@5.3.0:
     resolution: {integrity: sha512-b0P0sZPKtyu8HkeRAfCq0IfURZK+SuwMjY1UXGBU27wpAiTwQAIlq56IbIO+ytk/JjS1fMR14ee5WBBfKi5J6A==}
 
-  aria-query@5.3.2:
-    resolution: {integrity: sha512-COROpnaoap1E2F000S62r6A60uHZnmlvomhfyT2DlTcrY1OrBKn2UhH7qn5wTC9zMvD0AY7csdPSNwKP+7WiQw==}
-    engines: {node: '>= 0.4'}
-
   assertion-error@2.0.1:
     resolution: {integrity: sha512-Izi8RQcffqCeNVgFigKli1ssklIbpHnCYc6AknXGYoB6grJqyeby7jv12JUQgmTAnIDnbck1uxksT4dzN3PWBA==}
     engines: {node: '>=12'}
@@ -3276,6 +2939,12 @@ packages:
     resolution: {integrity: sha512-eYm0QWBtUrBWZWG0d386OGAw16Z995PiOVo2B7bjWSbHedGl5e0ZWaq65kOGgUSNesEIDkB9ISbTg/JK9dhCZA==}
     engines: {node: '>=6'}
 
+  cmdk@1.1.1:
+    resolution: {integrity: sha512-Vsv7kFaXm+ptHDMZ7izaRsP70GgrW9NBNGswt9OZaVBLlE0SNpDq8eu/VGXyF9r7M0azK3Wy7OlYXsuyYLFzHg==}
+    peerDependencies:
+      react: ^18 || ^19 || ^19.0.0-rc
+      react-dom: ^18 || ^19 || ^19.0.0-rc
+
   comma-separated-tokens@2.0.3:
     resolution: {integrity: sha512-Fu4hJdvzeylCfQPp9SGWidpzrMs7tTrlu6Vb8XGaRGck8QSNZJJp538Wrb60Lax4fPwR64ViY468OIUTbRlGZg==}
 
@@ -3314,9 +2983,6 @@ packages:
   css-tree@3.2.1:
     resolution: {integrity: sha512-X7sjQzceUhu1u7Y/ylrRZFU2FS6LRiFVp6rKLPg23y3x3c3DOKAwuXGDp+PAGjh6CSnCjYeAul8pcT8bAl+lSA==}
     engines: {node: ^10 || ^12.20.0 || ^14.13.0 || >=15.0.0}
-
-  css.escape@1.5.1:
-    resolution: {integrity: sha512-YUifsXXuknHlUsmlgyY0PKzgPOr7/FjCePfHNt0jxm83wHZi44VDMQ7/fGNkjY3/jV1MC+1CmZbaHzugyeRtpg==}
 
   csstype@3.2.3:
     resolution: {integrity: sha512-z1HGKcYy2xA8AGQfwrn0PAy+PB7X/GSj3UVJW9qKyn43xWa+gl5nXmU4qqLMRzWVLFC8KusUX8T/0kCiOYpAIQ==}
@@ -3375,9 +3041,6 @@ packages:
 
   dom-accessibility-api@0.5.16:
     resolution: {integrity: sha512-X7BJ2yElsnOJ30pZF4uIIDfBEVgF4XEBxL9Bxhy6dnrm5hkzqmsWHGTiHqRiITNhMyFLyAiWndIJP7Z1NTteDg==}
-
-  dom-accessibility-api@0.6.3:
-    resolution: {integrity: sha512-7ZgogeTnjuHbo+ct10G9Ffp0mif17idi0IyWNVA/wcwcm7NPOD/WEHVP3n7n3MhXqxoIYm8d6MuZohYWIZ4T3w==}
 
   dts-resolver@3.0.0:
     resolution: {integrity: sha512-1T1f+z+4tl9XD+m+0HBgWoL/nm0bOIffyWaUuUSBlFg/86IWvfx+wjNaO/ybU0AJzG9/Mi5hBUgGV6zCmWEN7Q==}
@@ -3608,10 +3271,6 @@ packages:
   import-without-cache@0.4.1:
     resolution: {integrity: sha512-vXoV9PjKHEednCUu01e98TkImxy67e3BJXbTIOmIq4Hyzw3IAwYRcuPkfeTzJzwyyts4kjuA73x+pWJLc4f86A==}
     engines: {node: ^22.18.0 || >=24.0.0}
-
-  indent-string@4.0.0:
-    resolution: {integrity: sha512-EdDDZu4A2OyIK7Lr/2zG+w5jmbuk1DVBnEwREQvBzspBJkCEbRa8GxU1lghYcaGJCnRWibjDXlq779X1/y5xwg==}
-    engines: {node: '>=8'}
 
   inherits@2.0.4:
     resolution: {integrity: sha512-k/vGaX4/Yla3WzyMCvTQOXYeIHvqOKtnqBduzTHpzpQZzAskKMhZ2K+EnBiSM9zGSoIFeMpXKxa4dYeZIQqewQ==}
@@ -3958,10 +3617,6 @@ packages:
     resolution: {integrity: sha512-Lbgzdk0h4juoQ9fCKXW4by0UJqj+nOOrI9MJ1sSj4nI8aI2eo1qmvQEie4VD1glsS250n15LsWsYtCugiStS5A==}
     engines: {node: '>=18'}
 
-  min-indent@1.0.1:
-    resolution: {integrity: sha512-I9jwMn07Sy/IwOj3zVkVik2JTvgpaykDZEigL6Rx6N9LbMywwUSMtxET+7lVoDLLd3O3IXwJwvuuns8UB/HeAg==}
-    engines: {node: '>=4'}
-
   ms@2.1.3:
     resolution: {integrity: sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==}
 
@@ -4153,10 +3808,6 @@ packages:
     resolution: {integrity: sha512-E8LUcbtBWt20bbl2YoHfx4ZDBdxVTfOKtCZn9cDSJ4l6/nuoApcpIBcj47t2wZoVX8g2ZHuMHbiShgCR1T5Sog==}
     engines: {node: '>=0.10.0'}
 
-  redent@3.0.0:
-    resolution: {integrity: sha512-6tDA8g98We0zd0GvVeMT9arEOnTw9qM03L9cJXaCjrip1OO764RDBLBfrB4cwzNGDj5OA5ioymC9GkizgWJDUg==}
-    engines: {node: '>=8'}
-
   regex-recursion@6.0.2:
     resolution: {integrity: sha512-0YCaSCq2VRIebiaUviZNs0cBz1kg5kVS2UKUfNIx8YVs1cN3AV7NTctO5FOKBA+UT2BPJIWZauYHPqJODG50cg==}
 
@@ -4289,6 +3940,16 @@ packages:
   sisteransi@1.0.5:
     resolution: {integrity: sha512-bLGGlR1QxBcynn2d5YmDX4MGjlZvy2MRBDRNHLJ8VI6l6+9FUiyTFNJ0IveOSP0bcXgVDPRcfGqA0pjaqUpfVg==}
 
+  sonner@2.0.8:
+    resolution: {integrity: sha512-UM/ByIoFra8yzV75n1o0Puu0bw5U/9UNnDacrJNspekBewIfsQ3D6ez1nvlWpt7aTsO6rujQtifBpycwIivqlg==}
+    peerDependencies:
+      '@types/react': ^18.0.0 || ^19.0.0
+      react: ^18.0.0 || ^19.0.0 || ^19.0.0-rc
+      react-dom: ^18.0.0 || ^19.0.0 || ^19.0.0-rc
+    peerDependenciesMeta:
+      '@types/react':
+        optional: true
+
   source-map-js@1.2.2:
     resolution: {integrity: sha512-KGj/8Y43x35aZVDtt+J4mK1hoLGHULMYfSkODJNQjNDC3oW1PqPoxMwo0pLUsWM/UEGzON/NxeHywEfNXNP3Vw==}
     engines: {node: '>=0.10.0'}
@@ -4309,10 +3970,6 @@ packages:
 
   stringify-entities@4.0.4:
     resolution: {integrity: sha512-IwfBptatlO+QCJUo19AqvrPNqlVMpW9YEL2LIVY+Rpv2qsjCGxaDLNRgeGsQWJhfItebuJhsGSLjaBbNSQ+ieg==}
-
-  strip-indent@3.0.0:
-    resolution: {integrity: sha512-laJTa3Jb+VQpaC6DseHhF7dXVqHTfJPCRDaEbid/drOhgitgYku/letMUqOXFoWV0zIIUbjpdH2t+tYj4bQMRQ==}
-    engines: {node: '>=8'}
 
   style-to-js@1.1.21:
     resolution: {integrity: sha512-RjQetxJrrUJLQPHbLku6U/ocGtzyjbJMP9lCNK7Ag0CNh690nSH8woqWH9u16nMjYBAok+i7JO1NP2pOy8IsPQ==}
@@ -4415,9 +4072,6 @@ packages:
         optional: true
       unrun:
         optional: true
-
-  tslib@2.8.1:
-    resolution: {integrity: sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w==}
 
   tslib@2.9.1:
     resolution: {integrity: sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==}
@@ -4666,8 +4320,6 @@ packages:
     resolution: {integrity: sha512-bXE4cR/kVZhKZX/RjPEflHaKVhUVl85noU3v6b8apfQEc1x4A+zBxjZ4lN8LqGd6WZ3dl98pY4o717VFmoPp+A==}
 
 snapshots:
-
-  '@adobe/css-tools@4.5.0': {}
 
   '@ai-sdk/anthropic@4.0.74(zod@4.6.5)':
     dependencies:
@@ -6155,17 +5807,17 @@ snapshots:
       - zod
       - zod-to-json-schema
 
-  '@statewalker/explorer.core@0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))':
+  '@statewalker/explorer.core@0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))':
     dependencies:
       '@json-render/core': 0.22.0(zod@4.6.5)
-      '@statewalker/mime.core': 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+      '@statewalker/mime.core': 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/shared-baseclass': 0.1.6
-      '@statewalker/shared-commands': 0.2.6(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+      '@statewalker/shared-commands': 0.4.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/shared-registry': 0.1.4
       '@statewalker/shared-slots': 0.2.6
-      '@statewalker/shell.core': 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+      '@statewalker/shell.core': 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/webrun-files': 0.12.0
-      '@statewalker/workspace.core': 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+      '@statewalker/workspace.core': 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       zod: 4.6.5
     transitivePeerDependencies:
       - '@types/json-schema'
@@ -6179,21 +5831,16 @@ snapshots:
 
   '@statewalker/fsm@0.38.2': {}
 
-  '@statewalker/inline.core@0.4.2':
+  '@statewalker/mime.core@0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)':
     dependencies:
+      '@statewalker/render.core': 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+      '@statewalker/shared-commands': 0.4.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/shared-registry': 0.1.4
       '@statewalker/shared-slots': 0.2.6
-
-  '@statewalker/mime.core@0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)':
-    dependencies:
-      '@statewalker/render.core': 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
-      '@statewalker/shared-commands': 0.2.6(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
-      '@statewalker/shared-registry': 0.1.4
-      '@statewalker/shared-slots': 0.2.6
-      '@statewalker/shell.core': 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+      '@statewalker/shell.core': 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/webrun-files': 0.12.0
       '@statewalker/webrun-files-mem': 0.12.0
-      '@statewalker/workspace.core': 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+      '@statewalker/workspace.core': 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
     transitivePeerDependencies:
       - '@types/json-schema'
       - '@valibot/to-json-schema'
@@ -6222,6 +5869,33 @@ snapshots:
       - valibot
       - zod
       - zod-to-json-schema
+
+  '@statewalker/render.core@0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)':
+    dependencies:
+      '@statewalker/shared-commands': 0.4.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+      '@statewalker/shared-registry': 0.1.4
+      '@statewalker/shared-slots': 0.2.6
+      '@statewalker/webrun-files': 0.12.0
+      '@statewalker/workspace.core': 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+    transitivePeerDependencies:
+      - '@types/json-schema'
+      - '@valibot/to-json-schema'
+      - arktype
+      - effect
+      - sury
+      - typebox
+      - valibot
+      - zod
+      - zod-to-json-schema
+
+  '@statewalker/render.view.react@0.3.0(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(zod@4.6.5)':
+    dependencies:
+      '@json-render/core': 0.22.0(zod@4.6.5)
+      '@json-render/react': 0.22.0(react@19.3.0)(zod@4.6.5)
+      react: 19.3.0
+      react-dom: 19.3.0(react@19.3.0)
+    transitivePeerDependencies:
+      - zod
 
   '@statewalker/settings.core@0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)':
     dependencies:
@@ -6263,6 +5937,22 @@ snapshots:
       - zod
       - zod-to-json-schema
 
+  '@statewalker/shared-commands@0.4.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)':
+    dependencies:
+      '@standard-community/standard-json': 0.4.1(@standard-schema/spec@1.1.0)(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+      '@standard-schema/spec': 1.1.0
+      '@statewalker/shared-baseclass': 0.1.6
+    transitivePeerDependencies:
+      - '@types/json-schema'
+      - '@valibot/to-json-schema'
+      - arktype
+      - effect
+      - sury
+      - typebox
+      - valibot
+      - zod
+      - zod-to-json-schema
+
   '@statewalker/shared-generators@0.1.4': {}
 
   '@statewalker/shared-ids@0.1.4': {}
@@ -6277,13 +5967,13 @@ snapshots:
     dependencies:
       '@statewalker/shared-baseclass': 0.1.6
 
-  '@statewalker/shell.core@0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)':
+  '@statewalker/shell.core@0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)':
     dependencies:
-      '@statewalker/render.core': 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
-      '@statewalker/shared-commands': 0.2.6(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+      '@statewalker/render.core': 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+      '@statewalker/shared-commands': 0.4.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/shared-registry': 0.1.4
       '@statewalker/shared-slots': 0.2.6
-      '@statewalker/workspace.core': 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+      '@statewalker/workspace.core': 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       dockview-core: 8.4.0
     transitivePeerDependencies:
       - '@types/json-schema'
@@ -6296,14 +5986,118 @@ snapshots:
       - zod
       - zod-to-json-schema
 
-  '@statewalker/webapp.browser@0.8.0(@statewalker/webrun-files@0.12.0)(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)':
+  '@statewalker/shell.view.react@0.5.0(@types/json-schema@7.0.15)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)':
     dependencies:
-      '@statewalker/render.core': 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+      '@statewalker/render.core': 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+      '@statewalker/render.view.react': 0.3.0(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(zod@4.6.5)
+      '@statewalker/shared-commands': 0.4.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+      '@statewalker/shared-registry': 0.1.4
+      '@statewalker/shared-slots': 0.2.6
+      '@statewalker/shell.core': 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+      '@statewalker/ui.view.react': 0.5.0(@types/json-schema@7.0.15)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+      '@statewalker/ui.view.shadcn': 0.1.5(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      '@statewalker/workspace.core': 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+      dockview-react: 8.4.0(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      lucide-react: 1.52.0(@types/react@19.3.0)(react@19.3.0)
+      react: 19.3.0
+      react-dom: 19.3.0(react@19.3.0)
+    transitivePeerDependencies:
+      - '@types/json-schema'
+      - '@types/react'
+      - '@types/react-dom'
+      - '@valibot/to-json-schema'
+      - arktype
+      - effect
+      - sury
+      - typebox
+      - valibot
+      - zod
+      - zod-to-json-schema
+
+  '@statewalker/ui.view.react@0.4.0(@types/json-schema@7.0.15)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)':
+    dependencies:
+      '@statewalker/shared-baseclass': 0.1.6
       '@statewalker/shared-commands': 0.2.6(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
-      '@statewalker/shell.core': 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
-      '@statewalker/webapp.core': 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
-      '@statewalker/webrun-site-host': 0.4.0(@statewalker/webrun-files@0.12.0)
+      '@statewalker/shared-registry': 0.1.4
+      '@statewalker/shared-slots': 0.2.6
+      '@statewalker/ui.view.shadcn': 0.1.5(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      '@statewalker/workspace.browser': 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/workspace.core': 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+      '@tanstack/react-query': 5.104.1(react@19.3.0)
+      lucide-react: 1.52.0(@types/react@19.3.0)(react@19.3.0)
+      react: 19.3.0
+      react-dom: 19.3.0(react@19.3.0)
+    transitivePeerDependencies:
+      - '@types/json-schema'
+      - '@types/react'
+      - '@types/react-dom'
+      - '@valibot/to-json-schema'
+      - arktype
+      - effect
+      - sury
+      - typebox
+      - valibot
+      - zod
+      - zod-to-json-schema
+
+  '@statewalker/ui.view.react@0.5.0(@types/json-schema@7.0.15)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)':
+    dependencies:
+      '@statewalker/shared-baseclass': 0.1.6
+      '@statewalker/shared-commands': 0.4.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+      '@statewalker/shared-registry': 0.1.4
+      '@statewalker/shared-slots': 0.2.6
+      '@statewalker/ui.view.shadcn': 0.1.5(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      '@statewalker/workspace.browser': 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+      '@statewalker/workspace.core': 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+      '@tanstack/react-query': 5.104.1(react@19.3.0)
+      lucide-react: 1.52.0(@types/react@19.3.0)(react@19.3.0)
+      react: 19.3.0
+      react-dom: 19.3.0(react@19.3.0)
+    transitivePeerDependencies:
+      - '@types/json-schema'
+      - '@types/react'
+      - '@types/react-dom'
+      - '@valibot/to-json-schema'
+      - arktype
+      - effect
+      - sury
+      - typebox
+      - valibot
+      - zod
+      - zod-to-json-schema
+
+  '@statewalker/ui.view.shadcn@0.1.5(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)':
+    dependencies:
+      '@radix-ui/react-alert-dialog': 1.1.23(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      '@radix-ui/react-dialog': 1.1.23(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      '@radix-ui/react-label': 2.1.15(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      '@radix-ui/react-scroll-area': 1.2.18(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      '@radix-ui/react-select': 2.3.7(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      '@radix-ui/react-separator': 1.1.15(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      '@radix-ui/react-tabs': 1.1.21(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      '@statewalker/shared-registry': 0.1.4
+      class-variance-authority: 0.7.1
+      clsx: 2.1.1
+      cmdk: 1.1.1(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      lucide-react: 1.52.0(@types/react@19.3.0)(react@19.3.0)
+      radix-ui: 1.6.7(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      react: 19.3.0
+      react-dom: 19.3.0(react@19.3.0)
+      react-resizable-panels: 4.14.2(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      sonner: 2.0.8(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      tailwind-merge: 3.7.0
+    transitivePeerDependencies:
+      - '@types/react'
+      - '@types/react-dom'
+
+  '@statewalker/webapp.browser@0.9.0(@statewalker/webrun-files@0.12.0)(zod@4.6.5)':
+    dependencies:
+      '@statewalker/render.core': 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+      '@statewalker/shared-commands': 0.4.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+      '@statewalker/shell.core': 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+      '@statewalker/webapp.core': 0.9.0(zod@4.6.5)
+      '@statewalker/webrun-site-host': 0.4.0(@statewalker/webrun-files@0.12.0)
+      '@statewalker/workspace.core': 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
     transitivePeerDependencies:
       - '@statewalker/webrun-files'
       - '@types/json-schema'
@@ -6316,13 +6110,13 @@ snapshots:
       - zod
       - zod-to-json-schema
 
-  '@statewalker/webapp.core@0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)':
+  '@statewalker/webapp.core@0.9.0(zod@4.6.5)':
     dependencies:
       '@statewalker/webrun-files': 0.12.0
       '@statewalker/webrun-modules': 0.4.0
       '@statewalker/webrun-site-builder': 0.3.0(@statewalker/webrun-files@0.12.0)
       '@statewalker/webrun-site-host': 0.4.0(@statewalker/webrun-files@0.12.0)
-      '@statewalker/workspace.core': 0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+      '@statewalker/workspace.core': 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
     transitivePeerDependencies:
       - '@types/json-schema'
       - '@valibot/to-json-schema'
@@ -6415,11 +6209,51 @@ snapshots:
       - zod
       - zod-to-json-schema
 
+  '@statewalker/workspace.browser@0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)':
+    dependencies:
+      '@statewalker/shared-baseclass': 0.1.6
+      '@statewalker/shared-commands': 0.4.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+      '@statewalker/shared-registry': 0.1.4
+      '@statewalker/webrun-files': 0.12.0
+      '@statewalker/webrun-files-browser': 0.12.0
+      '@statewalker/workspace.core': 0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+      idb-keyval: 6.3.0
+    transitivePeerDependencies:
+      - '@types/json-schema'
+      - '@valibot/to-json-schema'
+      - arktype
+      - effect
+      - sury
+      - typebox
+      - valibot
+      - zod
+      - zod-to-json-schema
+
   '@statewalker/workspace.core@0.8.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)':
     dependencies:
       '@statewalker/shared-adapters': 0.1.4
       '@statewalker/shared-baseclass': 0.1.6
       '@statewalker/shared-commands': 0.2.6(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
+      '@statewalker/shared-logger': 0.1.6
+      '@statewalker/webrun-builder': 0.5.0
+      '@statewalker/webrun-files': 0.12.0
+      '@statewalker/webrun-files-composite': 0.12.0
+    transitivePeerDependencies:
+      - '@types/json-schema'
+      - '@valibot/to-json-schema'
+      - arktype
+      - effect
+      - sury
+      - typebox
+      - valibot
+      - zod
+      - zod-to-json-schema
+
+  '@statewalker/workspace.core@0.9.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)':
+    dependencies:
+      '@statewalker/shared-adapters': 0.1.4
+      '@statewalker/shared-baseclass': 0.1.6
+      '@statewalker/shared-commands': 0.4.0(@types/json-schema@7.0.15)(zod-to-json-schema@3.25.2(zod@4.6.5))(zod@4.6.5)
       '@statewalker/shared-logger': 0.1.6
       '@statewalker/webrun-builder': 0.5.0
       '@statewalker/webrun-files': 0.12.0
@@ -6452,18 +6286,6 @@ snapshots:
       lz-string: 1.5.0
       picocolors: 1.1.1
       pretty-format: 27.5.1
-
-  '@testing-library/jest-dom@7.0.1(@testing-library/dom@10.4.2)(vitest@5.0.3(@types/node@26.6.4)(jsdom@30.1.2)(vite@8.3.2(@types/node@26.6.4)(esbuild@0.28.2)(tsx@4.23.15)(yaml@2.9.1)))':
-    dependencies:
-      '@adobe/css-tools': 4.5.0
-      '@testing-library/dom': 10.4.2
-      aria-query: 5.3.2
-      css.escape: 1.5.1
-      dom-accessibility-api: 0.6.3
-      picocolors: 1.1.1
-      redent: 3.0.0
-    optionalDependencies:
-      vitest: 5.0.3(@types/node@26.6.4)(jsdom@30.1.2)(vite@8.3.2(@types/node@26.6.4)(esbuild@0.28.2)(tsx@4.23.15)(yaml@2.9.1))
 
   '@testing-library/react@16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)':
     dependencies:
@@ -6738,13 +6560,11 @@ snapshots:
 
   aria-hidden@1.2.6:
     dependencies:
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   aria-query@5.3.0:
     dependencies:
       dequal: 2.0.3
-
-  aria-query@5.3.2: {}
 
   assertion-error@2.0.1: {}
 
@@ -6802,6 +6622,18 @@ snapshots:
 
   clsx@2.1.1: {}
 
+  cmdk@1.1.1(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0):
+    dependencies:
+      '@radix-ui/react-compose-refs': 1.1.5(@types/react@19.3.0)(react@19.3.0)
+      '@radix-ui/react-dialog': 1.1.23(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      '@radix-ui/react-id': 1.1.4(@types/react@19.3.0)(react@19.3.0)
+      '@radix-ui/react-primitive': 2.1.10(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      react: 19.3.0
+      react-dom: 19.3.0(react@19.3.0)
+    transitivePeerDependencies:
+      - '@types/react'
+      - '@types/react-dom'
+
   comma-separated-tokens@2.0.3: {}
 
   commander@4.1.1: {}
@@ -6831,8 +6663,6 @@ snapshots:
     dependencies:
       mdn-data: 2.27.1
       source-map-js: 1.2.2
-
-  css.escape@1.5.1: {}
 
   csstype@3.2.3: {}
 
@@ -6880,8 +6710,6 @@ snapshots:
       dockview-core: 8.4.0
 
   dom-accessibility-api@0.5.16: {}
-
-  dom-accessibility-api@0.6.3: {}
 
   dts-resolver@3.0.0: {}
 
@@ -7160,8 +6988,6 @@ snapshots:
   import-meta-resolve@4.2.0: {}
 
   import-without-cache@0.4.1: {}
-
-  indent-string@4.0.0: {}
 
   inherits@2.0.4: {}
 
@@ -7682,8 +7508,6 @@ snapshots:
     dependencies:
       mime-db: 1.54.0
 
-  min-indent@1.0.1: {}
-
   ms@2.1.3: {}
 
   mz@2.7.0:
@@ -7892,7 +7716,7 @@ snapshots:
     dependencies:
       react: 19.3.0
       react-style-singleton: 2.2.3(@types/react@19.3.0)(react@19.3.0)
-      tslib: 2.8.1
+      tslib: 2.9.1
     optionalDependencies:
       '@types/react': 19.3.0
 
@@ -7901,7 +7725,7 @@ snapshots:
       react: 19.3.0
       react-remove-scroll-bar: 2.3.8(@types/react@19.3.0)(react@19.3.0)
       react-style-singleton: 2.2.3(@types/react@19.3.0)(react@19.3.0)
-      tslib: 2.8.1
+      tslib: 2.9.1
       use-callback-ref: 1.3.3(@types/react@19.3.0)(react@19.3.0)
       use-sidecar: 1.1.3(@types/react@19.3.0)(react@19.3.0)
     optionalDependencies:
@@ -7916,16 +7740,11 @@ snapshots:
     dependencies:
       get-nonce: 1.0.1
       react: 19.3.0
-      tslib: 2.8.1
+      tslib: 2.9.1
     optionalDependencies:
       '@types/react': 19.3.0
 
   react@19.3.0: {}
-
-  redent@3.0.0:
-    dependencies:
-      indent-string: 4.0.0
-      strip-indent: 3.0.0
 
   regex-recursion@6.0.2:
     dependencies:
@@ -8136,6 +7955,13 @@ snapshots:
 
   sisteransi@1.0.5: {}
 
+  sonner@2.0.8(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0):
+    dependencies:
+      react: 19.3.0
+      react-dom: 19.3.0(react@19.3.0)
+    optionalDependencies:
+      '@types/react': 19.3.0
+
   source-map-js@1.2.2: {}
 
   source-map-js@1.2.4: {}
@@ -8150,10 +7976,6 @@ snapshots:
     dependencies:
       character-entities-html4: 2.1.0
       character-entities-legacy: 3.0.0
-
-  strip-indent@3.0.0:
-    dependencies:
-      min-indent: 1.0.1
 
   style-to-js@1.1.21:
     dependencies:
@@ -8244,10 +8066,7 @@ snapshots:
       - oxc-resolver
       - vue-tsc
 
-  tslib@2.8.1: {}
-
-  tslib@2.9.1:
-    optional: true
+  tslib@2.9.1: {}
 
   tsx@4.23.15:
     dependencies:
@@ -8342,7 +8161,7 @@ snapshots:
   use-callback-ref@1.3.3(@types/react@19.3.0)(react@19.3.0):
     dependencies:
       react: 19.3.0
-      tslib: 2.8.1
+      tslib: 2.9.1
     optionalDependencies:
       '@types/react': 19.3.0
 
@@ -8350,7 +8169,7 @@ snapshots:
     dependencies:
       detect-node-es: 1.1.0
       react: 19.3.0
-      tslib: 2.8.1
+      tslib: 2.9.1
     optionalDependencies:
       '@types/react': 19.3.0
 

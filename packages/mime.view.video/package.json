@@ -42,9 +42,9 @@
   },
   "dependencies": {
     "@json-render/core": "catalog:",
-    "@statewalker/render.view.react": "workspace:^",
-    "@statewalker/ui.view.react": "workspace:^",
-    "@statewalker/shell.view.react": "workspace:^",
+    "@statewalker/render.view.react": "catalog:",
+    "@statewalker/ui.view.react": "catalog:",
+    "@statewalker/shell.view.react": "catalog:",
     "@statewalker/render.core": "catalog:",
     "@statewalker/mime.core": "catalog:",
     "@statewalker/shared-commands": "catalog:",

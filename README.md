@@ -2,26 +2,28 @@
 
 ## What it is
 
-React renderers for the statewalker application shell. Each package here is
-the view half of a logic package: the logic package (for example
-`@statewalker/shell.core`) holds state, commands and slots with no React, and
-the package here (`@statewalker/shell.view.react`) renders them. Together they
-give an app a React mount, a dockview-based shell, a settings dialog, a file
-explorer, viewers for images, Markdown, PDF and video, and the AI settings
-tabs. All packages are published to npm under `@statewalker/*`.
+React views of the statewalker integration fragments: a file explorer, viewers
+for images, Markdown, PDF and video, the workspace header items, the web-app
+frame and the AI settings tabs. Each package here is the view half of a logic
+package: the logic package (for example `@statewalker/explorer.core`) holds
+state, commands and slots with no React, and the package here
+(`@statewalker/explorer.view.react`) renders them. All packages are published
+to npm under `@statewalker/*`.
 
-## The shape: fifteen view packages, no apps
+The core views (`shell.view.react`, `ui.view.react`, `ui.view.shadcn`,
+`render.view.react`, `settings.view.react`, `inline.view.react`) moved to
+[statewalker-platform](https://github.com/statewalker/statewalker-platform)'s
+`packages-react/` with their names (statewalker/statewalker-root#245), and
+are released from there. The packages here use their npm releases. This
+repository is archived once the integration views have a home
+(statewalker/statewalker-root#210).
+
+## The shape: nine view packages, no apps
 
 ```
 packages/
-  ui.view.react             React mount, <AppRoot>, core:views slot, workspace hooks, theme CSS
-  ui.view.shadcn            shadcn/ui primitives and cn()
-  render.view.react         <SpecRenderer>; re-exports from @json-render/react
-  shell.view.react          dockview host, MainShell, header, the "json" dock panel, tab icons
   workspace.view.react      workspace label header item, switch-workspace button
-  settings.view.react       settings dialog and settings button
   explorer.view.react       file-explorer panels (list, breadcrumbs, filter, drag and drop)
-  inline.view.react         <InlineContent> and the built-in inline components
   mime.view.image           image/* viewer
   mime.view.markdown        text/markdown viewer and a reusable <Markdown> component
   mime.view.pdf             application/pdf viewer (browser built-in PDF viewer)
@@ -33,14 +35,8 @@ packages/
 
 | Package | npm |
 | --- | --- |
-| [`@statewalker/ui.view.react`](packages/ui.view.react) | [npm](https://www.npmjs.com/package/@statewalker/ui.view.react) |
-| [`@statewalker/ui.view.shadcn`](packages/ui.view.shadcn) | [npm](https://www.npmjs.com/package/@statewalker/ui.view.shadcn) |
-| [`@statewalker/render.view.react`](packages/render.view.react) | [npm](https://www.npmjs.com/package/@statewalker/render.view.react) |
-| [`@statewalker/shell.view.react`](packages/shell.view.react) | [npm](https://www.npmjs.com/package/@statewalker/shell.view.react) |
 | [`@statewalker/workspace.view.react`](packages/workspace.view.react) | [npm](https://www.npmjs.com/package/@statewalker/workspace.view.react) |
-| [`@statewalker/settings.view.react`](packages/settings.view.react) | [npm](https://www.npmjs.com/package/@statewalker/settings.view.react) |
 | [`@statewalker/explorer.view.react`](packages/explorer.view.react) | [npm](https://www.npmjs.com/package/@statewalker/explorer.view.react) |
-| [`@statewalker/inline.view.react`](packages/inline.view.react) | [npm](https://www.npmjs.com/package/@statewalker/inline.view.react) |
 | [`@statewalker/mime.view.image`](packages/mime.view.image) | [npm](https://www.npmjs.com/package/@statewalker/mime.view.image) |
 | [`@statewalker/mime.view.markdown`](packages/mime.view.markdown) | [npm](https://www.npmjs.com/package/@statewalker/mime.view.markdown) |
 | [`@statewalker/mime.view.pdf`](packages/mime.view.pdf) | [npm](https://www.npmjs.com/package/@statewalker/mime.view.pdf) |
@@ -62,10 +58,10 @@ src/
 
 Each package exports `.` and `./fragment` from `dist/` (JS and `.d.ts`) and,
 when it has a stylesheet, `./styles` from `src/styles.css`.
-`render.view.react` exports only `.`. `webapp.view.react` has no `./styles` and
-keeps its sources directly in `src/`. Packages ship both `dist/` and `src/`.
+`webapp.view.react` has no `./styles` and keeps its sources directly in `src/`. Packages ship both `dist/` and `src/`.
 
-The packages use these `@statewalker` packages from npm: `shell.core`,
+The packages use these `@statewalker` packages from npm: the core views
+above, `shell.core`,
 `workspace.core`, `workspace.browser`, `render.core`, `mime.core`,
 `explorer.core`, `inline.core`, `settings.core`, `webapp.browser`,
 `ai-config.core`, `ai-local-models.core`, `shared-baseclass`,
@@ -116,8 +112,12 @@ the other's components.
 ### Dependency specifiers
 
 Packages inside this repository depend on each other with `workspace:^`.
-Everything else comes from the pnpm catalog in `pnpm-workspace.yaml`
-(`catalog:`); `react` and `react-dom` are peers (`catalog:peers`, `>=18`).
+Everything else, the core views included, comes from the pnpm catalog in
+`pnpm-workspace.yaml` (`catalog:`); `react` and `react-dom` are peers
+(`catalog:peers`, `>=18`). The two AI views use the `ai-legacy` catalog: their
+logic packages (`ai-config.core`, `ai-local-models.core`) are no longer
+released and stay on `workspace.core` 0.8, so these views keep the core views'
+0.8-line releases until #53 removes them.
 
 ## What will surprise you
 

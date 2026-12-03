@@ -18,21 +18,28 @@ catalog:
   "@radix-ui/react-tabs": "^1.1.21"
   "@statewalker/ai-config.core": "^0.7.0"
   "@statewalker/ai-local-models.core": "^0.7.0"
-  "@statewalker/explorer.core": "^0.8.0"
-  "@statewalker/inline.core": "^0.4.0"
-  "@statewalker/mime.core": "^0.8.0"
-  "@statewalker/render.core": "^0.8.0"
-  "@statewalker/settings.core": "^0.8.0"
+  "@statewalker/explorer.core": "^0.9.0"
+  "@statewalker/inline.core": "^0.4.3"
+  # The six core views are released from statewalker-platform (statewalker/statewalker-root#245).
+  "@statewalker/inline.view.react": "^0.5.0"
+  "@statewalker/mime.core": "^0.9.0"
+  "@statewalker/render.core": "^0.9.0"
+  "@statewalker/render.view.react": "^0.3.0"
+  "@statewalker/settings.core": "^0.9.0"
+  "@statewalker/settings.view.react": "^0.5.0"
   "@statewalker/shared-baseclass": ^0.1.0
-  "@statewalker/shared-commands": ^0.2.0
+  "@statewalker/shared-commands": ^0.4.0
   "@statewalker/shared-registry": ^0.1.0
   "@statewalker/shared-slots": ^0.2.0
-  "@statewalker/shell.core": "^0.8.0"
-  "@statewalker/webapp.browser": "^0.8.0"
+  "@statewalker/shell.core": "^0.9.0"
+  "@statewalker/shell.view.react": "^0.5.0"
+  "@statewalker/ui.view.react": "^0.5.0"
+  "@statewalker/ui.view.shadcn": "^0.1.5"
+  "@statewalker/webapp.browser": "^0.9.0"
   "@statewalker/webrun-files": "^0.12.0"
   "@statewalker/webrun-files-mem": "^0.12.0"
-  "@statewalker/workspace.browser": "^0.8.0"
-  "@statewalker/workspace.core": "^0.8.0"
+  "@statewalker/workspace.browser": "^0.9.0"
+  "@statewalker/workspace.core": "^0.9.0"
   "@tanstack/react-query": "^5.104.1"
   "@testing-library/jest-dom": ^7.0.1
   "@testing-library/react": "^16.3.3"
@@ -64,3 +71,14 @@ catalogs:
   peers:
     "react": ">=18"
     "react-dom": ">=18"
+  # The AI settings views stay on the 0.8 line: @statewalker/ai-config.core and
+  # ai-local-models.core are no longer released (statewalker-ai removed them) and depend on
+  # workspace.core ^0.8.0, so these views use the views' last 0.8-line releases. Both views are
+  # removed by #53; this catalog goes with them.
+  ai-legacy:
+    "@statewalker/render.core": "^0.8.0"
+    "@statewalker/settings.core": "^0.8.0"
+    "@statewalker/shared-commands": "^0.2.0"
+    "@statewalker/ui.view.react": "^0.4.0"
+    "@statewalker/ui.view.shadcn": "^0.1.4"
+    "@statewalker/workspace.core": "^0.8.0"

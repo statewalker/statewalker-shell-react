@@ -41,9 +41,9 @@
     "build": "tsdown"
   },
   "dependencies": {
-    "@statewalker/ui.view.react": "workspace:^",
+    "@statewalker/ui.view.react": "catalog:",
     "@statewalker/shell.core": "catalog:",
-    "@statewalker/ui.view.shadcn": "workspace:^",
+    "@statewalker/ui.view.shadcn": "catalog:",
     "@statewalker/shared-commands": "catalog:",
     "@statewalker/shared-registry": "catalog:",
     "@statewalker/shared-slots": "catalog:",
@@ -56,6 +56,7 @@
     "react-dom": "catalog:peers"
   },
   "devDependencies": {
+    "@types/node": "catalog:",
     "@testing-library/react": "catalog:",
     "@types/react": "catalog:",
     "@types/react-dom": "catalog:",
