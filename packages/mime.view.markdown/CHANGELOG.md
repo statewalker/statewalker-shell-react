@@ -1,5 +1,16 @@
 # @statewalker/mime.view.markdown
 
+## 0.5.0
+
+### Minor Changes
+
+- b7d6c00: Use the core views (`shell.view.react`, `ui.view.react`, `ui.view.shadcn`, `render.view.react`) from their statewalker-platform releases. Move to the versions those releases use, so the views share one copy of each: the 0.9 line of the core packages (`shell.core`, `workspace.core`, `render.core`, `mime.core`, `explorer.core`, `webapp.browser`, `workspace.browser`) and `shared-commands` 0.4.
+
+### Patch Changes
+
+- Updated dependencies [b7d6c00]
+  - @statewalker/workspace.view.react@0.5.0
+
 ## 0.4.0
 
 ### Minor Changes
